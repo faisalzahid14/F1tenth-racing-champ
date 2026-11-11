@@ -1,0 +1,26 @@
+LEVINE_OBS v1.5 NATIVE EVIDENCE — 11 NOVEMBER 2026
+
+These are native simulated timed laps, not official ROS race-monitor results.
+Previous real ROS baseline: user screenshot17.770/17.780s, zero collisions.
+v1.4 reserve collided in real ROS; that version is not treated as validated.
+New release changes steering feedback family2->0, same .9 speed factor.
+
+release_stable_nominal: PASS; timed laps=[9.54, 9.51, 9.52, 9.51, 9.52, 9.53]
+release_stable_delay20_noise: PASS; timed laps=[9.35, 9.4, 9.4, 9.35, 9.34, 9.34]
+release_stable_jitter: PASS; timed laps=[9.36, 9.3, 9.29, 9.31, 9.34, 9.31]
+release_stable_pose: PASS; timed laps=[9.53, 9.53, 9.52]
+lag1delay1: PASS; timed laps=[9.3, 9.22, 9.26]
+soft0mu: PASS; timed laps=[9.37, 9.37, 9.33]
+old_d2: COLLISION; timed laps=[]
+soft0d3: COLLISION; timed laps=[]
+jitter23: COLLISION; timed laps=[]
+
+All released-profile PASS cases above had zero native collision flags.
+Oldfamily2/20msdelay collided around5.53s in upper-track region. This resembles
+but does not prove the mechanism of the real ROS failure.
+No claim of universal stability or guaranteed ROS performance.
+30ms pure delay and20–30msjitter remain known collision boundaries.
+Counterintuitive lap-time reductions with delay are tracking/actuator effects,
+not a reason to add delay. Always compare the full conditions.
+Experiments guard_* used a REJECTED additional braking governor. Not released.
+Raw logs include failures; native_runs.json records settings and results.

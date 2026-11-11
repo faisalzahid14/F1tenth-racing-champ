@@ -1,0 +1,4 @@
+Creating pinned Gym backend
+Gym reset; beginning physics/scan/contact compilation
+sim time 0.02 wall 0.7
+{"result": "COLLISION", "mode": "policy", "sim_time": 5.5299999999999265, "laps": [], "state": [-8.692201043897203, 9.013140730876135, 0.9103015065193176, 7.520841331481083], "reason": "LiDAR protective stop on planned route", "wall_seconds": 2.7137162685394287}

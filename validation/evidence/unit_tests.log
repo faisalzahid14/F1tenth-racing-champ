@@ -1,0 +1,51 @@
+test_indexed_guard_exact_random_and_grazing (test_attack.AttackTests.test_indexed_guard_exact_random_and_grazing) ... ok
+test_invalid_reference_rejected (test_attack.AttackTests.test_invalid_reference_rejected) ... ok
+test_inverse_actuator_bounds_and_positive_braking (test_attack.AttackTests.test_inverse_actuator_bounds_and_positive_braking) ... ok
+test_policy_invalid_scan_and_deadline_stop (test_attack.AttackTests.test_policy_invalid_scan_and_deadline_stop) ... ok
+test_reference_coordinates_and_finish_seam (test_attack.AttackTests.test_reference_coordinates_and_finish_seam) ... ok
+test_broadphase_preserves_rectangle_hits_and_grazing_boundaries (test_clearance_and_guard.GeometryTests.test_broadphase_preserves_rectangle_hits_and_grazing_boundaries) ... ok
+test_clearance_field_identity_and_outside_crop (test_clearance_and_guard.GeometryTests.test_clearance_field_identity_and_outside_crop) ... ok
+test_clearance_never_overrides_large_heading_or_position_error (test_clearance_and_guard.GeometryTests.test_clearance_never_overrides_large_heading_or_position_error) ... ok
+test_recorded_scan_braking_decisions_match_frozen_v09 (test_clearance_and_guard.GeometryTests.test_recorded_scan_braking_decisions_match_frozen_v09) ... ok
+test_vector_route_matches_scalar_including_wrap_and_vertices (test_clearance_and_guard.GeometryTests.test_vector_route_matches_scalar_including_wrap_and_vertices) ... ok
+test_all_laws_keep_actual_progress_and_steering_bounds (test_controller_bank.BankTests.test_all_laws_keep_actual_progress_and_steering_bounds) ... ok
+test_all_laws_off_route_stop (test_controller_bank.BankTests.test_all_laws_off_route_stop) ... ok
+test_fallback_never_raises_a_lower_requested_limit (test_controller_bank.BankTests.test_fallback_never_raises_a_lower_requested_limit) ... ok
+test_pace_falls_before_large_tracking_deviation (test_controller_bank.BankTests.test_pace_falls_before_large_tracking_deviation) ... ok
+test_unknown_law_rejected (test_controller_bank.BankTests.test_unknown_law_rejected) ... ok
+test_bad_scan_stops (test_controller_core.CoreChecks.test_bad_scan_stops) ... ok
+test_forward_obstacle_brakes_at_higher_speed (test_controller_core.CoreChecks.test_forward_obstacle_brakes_at_higher_speed) ... ok
+test_injected_front_obstacle_stops (test_controller_core.CoreChecks.test_injected_front_obstacle_stops) ... ok
+test_loop_continuity (test_controller_core.CoreChecks.test_loop_continuity) ... ok
+test_max_range_stops (test_controller_core.CoreChecks.test_max_range_stops) ... ok
+test_one_beam_immediate_obstacle_still_stops (test_controller_core.CoreChecks.test_one_beam_immediate_obstacle_still_stops) ... ok
+test_one_beam_obstacle_ahead_still_brakes (test_controller_core.CoreChecks.test_one_beam_obstacle_ahead_still_brakes) ... ok
+test_profile_brakes_before_upcoming_curve (test_controller_core.CoreChecks.test_profile_brakes_before_upcoming_curve) ... ok
+test_real_recorded_stop_scans_allow_cautious_motion (test_controller_core.CoreChecks.test_real_recorded_stop_scans_allow_cautious_motion) ... ok
+test_speed_profile_has_straights_and_slower_bends (test_controller_core.CoreChecks.test_speed_profile_has_straights_and_slower_bends) ... ok
+test_wrong_map_pose_stops (test_controller_core.CoreChecks.test_wrong_map_pose_stops) ... ok
+test_buffer_can_only_reduce_the_local_allowance (test_envelope.EnvelopeTests.test_buffer_can_only_reduce_the_local_allowance) ... ok
+test_fallback_and_finish_line_wrap_are_bounded (test_envelope.EnvelopeTests.test_fallback_and_finish_line_wrap_are_bounded) ... ok
+test_invalid_envelopes_are_rejected (test_envelope.EnvelopeTests.test_invalid_envelopes_are_rejected) ... ok
+test_width_constraints_preserve_cyclic_braking (test_envelope.EnvelopeTests.test_width_constraints_preserve_cyclic_braking) ... ok
+test_governor_reduces_speed_before_large_tracking_error (test_map_tracking.MapChecks.test_governor_reduces_speed_before_large_tracking_error) ... ok
+test_invalid_or_uncalibrated_speed_rejected (test_map_tracking.MapChecks.test_invalid_or_uncalibrated_speed_rejected) ... ok
+test_invalid_prediction_is_rejected (test_map_tracking.MapChecks.test_invalid_prediction_is_rejected) ... ok
+test_lookup_recovers_steady_model_acceleration (test_map_tracking.MapChecks.test_lookup_recovers_steady_model_acceleration) ... ok
+test_map_off_route_stops (test_map_tracking.MapChecks.test_map_off_route_stops) ... ok
+test_prediction_retains_actual_progress_for_braking (test_map_tracking.MapChecks.test_prediction_retains_actual_progress_for_braking) ... ok
+test_velocity_frame_conversion (test_map_tracking.MapChecks.test_velocity_frame_conversion) ... ok
+test_zero_and_symmetry (test_map_tracking.MapChecks.test_zero_and_symmetry) ... ok
+test_both_assets_have_matching_map_and_route_identities (test_round2.Round2Checks.test_both_assets_have_matching_map_and_route_identities) ... ok
+test_nonfinite_supervisor_input_fails_closed (test_round2.Round2Checks.test_nonfinite_supervisor_input_fails_closed) ... ok
+test_profiles_are_separate_bounded_copies (test_round2.Round2Checks.test_profiles_are_separate_bounded_copies) ... ok
+test_startup_capture_needs_known_clearance_and_small_heading_error (test_round2.Round2Checks.test_startup_capture_needs_known_clearance_and_small_heading_error) ... ok
+test_velocity_heading_and_body_clearance_have_distinct_roles (test_round2.Round2Checks.test_velocity_heading_and_body_clearance_have_distinct_roles) ... ok
+test_lower_position_heading_slip_gains_at_racing_speed (test_stable.StableChecks.test_lower_position_heading_slip_gains_at_racing_speed) ... ok
+test_release_profiles_cannot_enable_aggressive_family (test_stable.StableChecks.test_release_profiles_cannot_enable_aggressive_family) ... ok
+test_skipped_unused_guidance_preserves_scaled_command (test_stable.StableChecks.test_skipped_unused_guidance_preserves_scaled_command) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 3.047s
+
+OK

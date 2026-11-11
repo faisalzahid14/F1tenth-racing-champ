@@ -1,0 +1,8 @@
+Creating pinned Gym backend
+Gym reset; beginning physics/scan/contact compilation
+sim time 0.02 wall 0.8
+Timed lap 1 9.53
+sim time 20.02 wall 7.8
+Timed lap 2 9.53
+Timed lap 3 9.52
+{"result": "PASS", "backend": "committee_pinned_F110Env", "mode": "policy", "lap_times": [9.53, 9.53, 9.52], "seed": 77, "delay_steps": 0, "peak_measured_speed": 9.014309667362328, "max_route_error": 0.2399503181492141, "min_estimated_clearance_m": 0.04405343917854958, "min_pace": 1.0, "wall_seconds": 14.27117919921875, "configuration": {"width_buffer": 0.0, "narrow_ay": 4.0, "width_aware": false, "track": "levine_obs", "start": "practice", "start_dx": -0.025, "start_dy": 0.025, "start_dyaw": -0.03, "corridor": false, "clearance_aware": false, "no_governor": false, "adaptive_pace": false, "strict_tracking": false, "scaled_steering": true, "direct_input": "speed", "plan_prefix": "attack", "clearance_governor": false, "slew_rate": 3.0, "speed_factor": 0.9, "family": 0, "lead": 0.02, "mode": "policy", "laps": 3, "max_speed": 12.0, "lateral_accel": 10.0, "lookahead": 0.45, "prediction": 0.08, "accel_ramp": 8.0, "braking": 7.0, "gain": 1.0, "hybrid_weight": 0.5, "seed": 77, "noise": 0.01, "jitter_steps": 0, "sensor_lag_steps": 0, "delay": 0, "mu_scale": 1.0, "steer_kp": null}}

@@ -1,0 +1,7 @@
+46 unit tests passed. Both baseline and revised ROS adapter stub checks passed.
+No actual ROS runtime or laptop was available. Native tests reproduce the old
+20ms-delay collision and revised passing cases. Commands for each profile use
+validate_profiles.py. Delayed/noisy/jitter cases are explicit in native_runs.json.
+285 old/new-family0 command evaluations were bit-identical after removing an
+unused geometric steering calculation. Its median command-only runtime changed
+from .403ms to .220ms on this host; not a whole-loop or laptop benchmark.
